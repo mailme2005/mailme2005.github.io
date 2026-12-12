@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "weekend": "2026-11-28",
+  "weekend": "2026-12-12",
   "picks": [
     {
-      "id": "2026-11-28-a",
-      "title": { "en": "Big playground morning at Pasir Ris Park", "zh": "上午去白沙公园玩大型游乐场" },
-      "note": { "en": "Go early, before the heat and the afternoon showers. There's little shade, so bring hats and water. If it rains, Tampines Library is close by.", "zh": "早点去，避开中午的炎热和午后阵雨。树荫不多，记得带帽子和水。下雨的话，附近有淡滨尼图书馆。" },
+      "id": "2026-12-12-a",
+      "title": { "en": "Slide morning at Admiralty Park", "zh": "上午去海军部公园玩滑梯" },
+      "note": { "en": "Dozens of slides; follow the posted age signs. Little shade, so go early with hats and water. If it rains, Woodlands Library opens at 10am.", "zh": "这里有几十条滑梯，请按现场标示的年龄玩。树荫少，早点去，带帽子和水。下雨的话，兀兰图书馆10点开门。" },
       "part": "morning",
-      "area": "Pasir Ris",
-      "stops": ["sg-pasir-ris-park"],
-      "rainBackup": "sg-tampines-library"
+      "area": "Woodlands",
+      "stops": ["sg-admiralty-park"],
+      "rainBackup": "sg-woodlands-library"
     },
     {
-      "id": "2026-11-28-b",
-      "title": { "en": "Rain or shine: library and art room", "zh": "下雨也不怕：图书馆和美术室" },
-      "note": { "en": "The ocean-themed children's library at the National Library, then free art play at the National Gallery's Keppel Centre, best for ages 4 and up.", "zh": "先去国家图书馆的海洋主题儿童图书馆，再去国家美术馆的吉宝艺术教育中心免费玩美术，适合4岁以上。" },
+      "id": "2026-12-12-b",
+      "title": { "en": "Children's Garden, then the Christmas trains", "zh": "先去儿童花园，再看圣诞火车展" },
+      "note": { "en": "Toddler zone for ages 1 to 5, water play for 6 to 12, then the Christmas Train Show in the cool Flower Dome. Showers are likely on Sunday afternoon; if it's wet, go straight to the Flower Dome.", "zh": "1到5岁有幼儿区，6到12岁可玩水；然后去凉爽的花穹看圣诞火车展。周日下午可能有雷阵雨，下雨就直接去花穹。" },
       "part": "afternoon",
       "area": "Downtown Core",
-      "stops": ["sg-central-library", "sg-keppel-centre-for-art-education"]
+      "stops": ["sg-far-east-organization-childrens-garden", "sg-flower-dome"]
     },
     {
-      "id": "2026-11-28-c",
-      "title": { "en": "Water play, then the Science Centre", "zh": "先玩水，再去科学馆" },
-      "note": { "en": "Water play at Jurong Lake Gardens' Clusia Cove in the morning (pack spare clothes), then the Science Centre after lunch. KidsSTOP, for under-8s, needs booking.", "zh": "上午在裕廊湖花园的Clusia Cove玩水（带替换衣服），午饭后去科学馆。8岁以下的KidsSTOP需要预约。" },
+      "id": "2026-12-12-c",
+      "title": { "en": "Waterway walk, then the Toy Library", "zh": "水道散步，再去玩具图书馆" },
+      "note": { "en": "A flat stroller-friendly walk along Punggol Waterway in the morning, then Punggol Library's Toy Library and Storyteller Cove after lunch. Waterway Point is next door if it rains.", "zh": "上午沿榜鹅水道散步，路平，适合推车；午饭后去榜鹅图书馆的玩具图书馆和讲故事角。下雨的话，旁边就是榜鹅水滨坊。" },
       "part": "full_day",
-      "area": "Jurong East",
-      "stops": ["sg-jurong-lake-gardens", "sg-science-centre-singapore"],
-      "rainBackup": "sg-jurong-library"
+      "area": "Punggol",
+      "stops": ["sg-punggol-waterway-park", "sg-punggol-library"],
+      "rainBackup": "sg-waterway-point"
     }
   ]
 }
