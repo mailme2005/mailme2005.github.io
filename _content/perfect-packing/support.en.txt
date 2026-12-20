@@ -1,4 +1,4 @@
-@updated 2026-11-19
+@updated 2026-12-21
 @lede Drag, rotate and pack for every trip. How to play, progress and settings, all on one page.
 @contact Please tell us your device model, system version, game version and what went wrong. A screenshot helps if you have one. You’ll find the game version under Journey → Privacy & About. Don’t send passwords or personal details we don’t need.
 
@@ -18,11 +18,24 @@ Hints come in three steps: the first explains the idea, the second points to the
 Some levels have an extra rule, shown on the rule card at the top:
 - In the Neighbors challenge, the camera bag and scarf must share a cell edge. Touching at a corner does not count.
 - In the two-sided suitcase, an item cannot sit across the hinge in the middle.
+- In A Gift to Bring Home, the glass cottage must share at least one cell edge with the scarf. The dashed space is saved for a gift that arrives on the way, so pack the other items beside it.
 - Levels that show “Spare cells” don’t need to be filled completely.
 
 ### Where are the three bonus challenges?
 Tap Journey at the top right (on iPhone, the icon with four small squares), then open Travel Extras. The three challenges practice dividers, neighboring items and the two-sided suitcase. You can play them at any time, and each keeps its own completion record.
-The main journey has nine levels in three chapters, with three travel stickers to collect.
+The main journey has nine levels in three chapters. With the two new stories, there are five travel stickers to collect.
+
+### Where are the two new stories?
+Tap Journey. Your travel journal has cards for A Gift to Bring Home and A Weekend There and Back. Each story has three levels: the first is open any time, and the next two open in order. Finishing a story earns a sticker too.
+
+### What’s special about the rain boots and the sweater?
+Rain boots are hollow: the cell at the top of a boot can hold one sock, so the sock takes up no cell of the suitcase. Double-tap the sweater to switch between folded into a square and rolled into a strip. The trip home starts from the way you packed on the way there.
+
+### What is the souvenir poster?
+The last level of A Gift to Bring Home lets you choose to pack an extra souvenir poster. It is an optional challenge: it never affects your completion or sticker, and you can leave it any time.
+
+### Where can I see my packing keepsakes?
+Every time you finish a suitcase, the game draws a picture of it, arranged just as you packed it. Tap Journey, then My Packing Keepsakes. The pictures stay inside the game and are never saved to your photo library.
 
 ## Progress and saves
 ### How is my progress saved?
