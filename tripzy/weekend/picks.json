@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "weekend": "2026-12-19",
+  "weekend": "2026-12-26",
   "picks": [
     {
-      "id": "2026-12-19-a",
-      "title": { "en": "Playground morning at East Coast Park", "zh": "上午去东海岸公园玩游乐场" },
-      "note": { "en": "Coastal PlayGrove in Area B: a nature playgarden for ages 3 to 12 and water play for ages 5 to 12 (pack spare clothes). Little shade, so go early. If it rains, Parkway Parade is close by.", "zh": "B区的Coastal PlayGrove：3到12岁可玩自然游乐园，5到12岁可玩水（带替换衣服）。树荫少，早点去。下雨的话，附近有百汇广场。" },
+      "id": "2026-12-26-a",
+      "title": { "en": "Playgarden morning at Yishun Park", "zh": "上午去义顺公园玩自然游乐园" },
+      "note": { "en": "Shady trails, a big playground and a nature playgarden. Go early, as afternoon showers are forecast; Northpoint City is close by if it rains.", "zh": "林荫小径、大型游乐场和自然游乐园。预报下午有雷阵雨，早点去；下雨的话，附近就是北点城。" },
       "part": "morning",
-      "area": "Marine Parade",
-      "stops": ["sg-east-coast-park"],
-      "rainBackup": "sg-parkway-parade"
+      "area": "Yishun",
+      "stops": ["sg-yishun-park"],
+      "rainBackup": "sg-northpoint-city"
     },
     {
-      "id": "2026-12-19-b",
-      "title": { "en": "An indoor afternoon at the Children's Museum", "zh": "下午去儿童博物馆，下雨也不怕" },
-      "note": { "en": "Indoors and air-conditioned, for ages 12 and under. Entry is by session, at 2pm or 4pm, and each visit lasts 1 hour 45 minutes. Book online before you go; walk-ins depend on space.", "zh": "室内有冷气，适合12岁及以下。下午2点和4点各一场，每场1小时45分钟。请先上网预约；现场入场要看是否还有名额。" },
+      "id": "2026-12-26-b",
+      "title": { "en": "West Coast Park playground morning", "zh": "上午去西海岸公园玩游乐场" },
+      "note": { "en": "Eight playsets, from a flying fox to a toddler area. A short footpath stretch in Area 1 is closed for repairs. Clementi Library is the rain backup.", "zh": "八组游乐设施，从滑索到幼儿区都有。1区有一小段步道在维修，暂时封闭。下雨可改去金文泰图书馆。" },
+      "part": "morning",
+      "area": "Clementi",
+      "stops": ["sg-west-coast-park"],
+      "rainBackup": "sg-clementi-library"
+    },
+    {
+      "id": "2026-12-26-c",
+      "title": { "en": "Indoor afternoon at The Woodleigh Mall", "zh": "下午去兀里购物中心，下雨也不怕" },
+      "note": { "en": "Kiztopia's underwater-themed play space (paid, ages 1 to 12), then the mall. All indoors, so the showers don't matter. Expect school-holiday crowds.", "zh": "先去Kiztopia海底主题游乐场（收费，1到12岁），再逛商场。全在室内，不怕雷阵雨。学校假期，人会比较多。" },
       "part": "afternoon",
-      "area": "Museum",
-      "stops": ["sg-childrens-museum-singapore"]
-    },
-    {
-      "id": "2026-12-19-c",
-      "title": { "en": "HortPark playgrounds, then VivoCity", "zh": "先去园艺公园玩，再去怡丰城" },
-      "note": { "en": "Three playgrounds and a nature playgarden at HortPark in the morning, best for ages 1 to 8. After lunch, VivoCity's open-air Play Court on level 2. If it rains, Harbourfront Library is on level 3.", "zh": "上午在园艺公园玩三个游乐场和自然游乐园，最适合1到8岁。午饭后去怡丰城2楼的露天游乐场。下雨的话，3楼有港湾图书馆。" },
-      "part": "full_day",
-      "area": "Queenstown",
-      "stops": ["sg-hortpark", "sg-vivocity"],
-      "rainBackup": "sg-harbourfront-library"
+      "area": "Toa Payoh",
+      "stops": ["sg-kiztopia-club-woodleigh", "sg-the-woodleigh-mall"]
     }
   ]
 }
