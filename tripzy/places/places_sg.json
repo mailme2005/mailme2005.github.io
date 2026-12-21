@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "library_version": 2,
+  "library_version": 3,
   "country": "SG",
   "count": 53,
   "places": [
@@ -2162,13 +2162,13 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [],
-      "notes": "Mall hours come from the site banner 'OPEN TODAY: 10.30AM TO 10.30PM' and its mall setting openingHrs '10.30am to 10.30pm'. The '10am to 10pm' on the Visit page is the Customer Service Counter. Connected to Yishun MRT (Exit E to North Wing, Exit D to South Wing). Kids' play: a Wet Playground on Level 4 (North Wing) and the Shoe House dry playground on Level 3 (South Wing). Both are outdoor and 'may be temporarily closed during rainy weather', so they are not rain-proof.…",
+      "notes": "Mall hours come from the site banner 'OPEN TODAY: 10.30AM TO 10.30PM'; the '10am to 10pm' on the Visit page is the Customer Service Counter. Connected to Yishun MRT (Exit E to North Wing, Exit D to South Wing). Kids' play: a Wet Playground on Level 4 (North Wing) and the Shoe House dry playground on Level 3 (South Wing). Both are outdoor, are closed every Monday for maintenance, and 'may be temporarily closed during rainy weather', so they are not rain-proof.",
       "source": [
         "https://www.northpointcity.com.sg/home",
         "https://www.northpointcity.com.sg/visit",
         "https://www.northpointcity.com.sg/family"
       ],
-      "last_verified_at": "2026-11-21"
+      "last_verified_at": "2026-12-21"
     },
     {
       "id": "sg-our-tampines-hub",
