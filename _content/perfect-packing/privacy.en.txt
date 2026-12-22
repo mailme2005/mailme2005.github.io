@@ -4,7 +4,7 @@
 ## What we receive
 The game itself sends us nothing about you. We only receive your email address and your message if you choose to write to us.
 ### When you play
-Your arrangements, completed levels, Daily Suitcase records, travel stickers, packing keepsakes, and language and sound settings are saved on your device. The Daily Suitcase is built from your device’s date on the device itself; the date is never sent anywhere. Packing keepsakes are pictures the game draws of your own arrangements. They stay inside the game and are never saved to your photo library, so the game does not need access to your photos. The game has no ads, does not track you, gathers no usage statistics, and never asks for your camera, microphone, photos, contacts or location.
+Your arrangements, completed levels, Daily Suitcase records, travel stickers, packing keepsakes, and language and sound settings are saved on your device. The Daily Suitcase is built from your device’s date on the device itself; the date is never sent anywhere. Packing keepsakes are pictures the game draws of your own arrangements, kept inside the game. Only when you tap Share on a Daily Suitcase does the game draw a picture on your device and hand it to the system share sheet, where you decide whom to send it to, or choose Save Image to add it to your photo library. The game never reads your photo library and never sends the picture to us. The game has no ads, does not track you, gathers no usage statistics, and never asks for your camera, microphone, contacts or location.
 @include email
 
 @include who-offline
