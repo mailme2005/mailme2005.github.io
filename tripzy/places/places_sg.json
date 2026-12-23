@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "library_version": 5,
+  "library_version": 6,
   "country": "SG",
   "count": 53,
   "places": [
@@ -73,7 +73,7 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-woodlands-library"
+        "sg-northpoint-city"
       ],
       "notes": "Open 24 hours, but the nature area is open only 7am to 7pm. NParks says the park has 26 slides, for children and adults, and asks visitors to follow the posted age groups. The North Entrance car park closed permanently on 1 Aug 2023. Use the West car park on Riverside Road (61 car lots) or the Woodlands Waterfront Park car park. NParks lists both Woodlands and Woodlands North MRT and does not say which is nearer. The unpaved nature-area path is … Not yet confirmed: nursing room, diaper changing.",
       "source": [
@@ -233,7 +233,7 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-tampines-library"
+        "sg-our-tampines-hub"
       ],
       "notes": "Open 24 hours. 41.7 ha park around the reservoir with a 4.3 km gravel jogging loop, a floating deck and a bird singing area. NParks says it is 200 m from Bedok Reservoir MRT. Carpark A has 91 car lots and Carpark B 83; parking fees apply. Wheelchair accessible. The nearby paid water park is a separate business and not part of this row. Backup Our Tampines Hub is about 2.2 km away. Not yet confirmed: playground details, nursing room, diaper changing, high chairs.",
       "source": [
@@ -311,7 +311,7 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-woodlands-library"
+        "sg-northpoint-city"
       ],
       "notes": "Daily 9am-6pm, last entry 5pm. Child (3-12) S$27 weekday/S$30 weekend for residents with free WildPass, S$34 non-residents; under 3 free with a ticketed adult over 21. Egg Splash wet play 9.30am-5.30pm with a toddler zone (swim diapers, no footwear), closed 8 Dec 2026 for maintenance; Treetop Play nets and trampolines. Nursing rooms at entrance, Penguin Cove, Food Central, Egg Splash. Trike/wagon rental S$18; free shuttle. M2 bus from Khatib MRT. Not yet confirmed: high chairs.",
       "source": [
@@ -398,7 +398,7 @@
       "walk_min_from_mrt": 5,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-bishan-library"
+        "sg-the-woodleigh-mall"
       ],
       "notes": "One of the largest urban parks in central Singapore, along Bishan Road and Ang Mo Kio Ave 1, with the naturalised Kallang River. The NParks page mentions a water playground only in passing (the cleansing biotope). It is a 5-minute walk from Bright Hill MRT via the Ang Mo Kio Ave 1 entrance; Bishan MRT is also listed. Three paid car parks (A: 130, B: 55, C: 78 car lots). The park straddles the Bishan and Ang Mo Kio planning areas. Not yet confirmed: nursing room, diaper changing.",
       "source": [
@@ -1302,7 +1302,7 @@
       "walk_min_from_mrt": null,
       "parking": false,
       "rainy_day_backup_ids": [
-        "sg-woodlands-library"
+        "sg-northpoint-city"
       ],
       "notes": "Free walk-in for groups under 10; 10 or more must book a paid educational tour. Open 9am-4pm, closed Tuesdays except public holidays. Milking viewing 9-10.30am (visitors cannot milk). Alfalfa hay S$6 a packet, sold until 3pm. Weekend/PH peak 9.30-11am. No visit to a cow farm in the month before. No parking at the farm: park at Sungei Buloh Wetland Reserve Neo Tiew Crescent car park and use the farm pedestrian gate. Not yet confirmed: nursing room, diaper changing.",
       "source": [
@@ -1383,7 +1383,6 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-harbourfront-library",
         "sg-vivocity"
       ],
       "notes": "3 playgrounds (sandpit area; slides and kiddie rides; space net) plus a nature playgarden suited to preschoolers. 10.7 ha; part of the Southern Ridges. Car park 149 lots, fees apply. NParks lists Commonwealth, HarbourFront, Labrador Park and Queenstown as nearby MRT stations, with no nearest or walk time. Cafe Canopy on site. Wheelchair and elderly friendly. Backup: Harbourfront Library in VivoCity, about 3 km. Not yet confirmed: nursing room, diaper changing.",
@@ -1685,7 +1684,6 @@
       "walk_min_from_mrt": 12,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-jurong-library",
         "sg-science-centre-singapore"
       ],
       "notes": "Hours are when both are open: Clusia Cove 8am-7pm, Forest Ramble 8am-10pm, Tue-Sun and PH. Both close Mon for maintenance (except PH) and Tue after a Mon PH. Lakeside Garden grounds open 24h. Heron Play and Snake Play at Forest Ramble closed for maintenance until further notice. North Carpark (Chinese Garden Rd) nearest. 12 min is Lakeside MRT to Entrance Pavilion; playground walk not stated. Not yet confirmed: nursing room, diaper changing.",
@@ -2051,8 +2049,7 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-the-woodleigh-mall",
-        "sg-bishan-library"
+        "sg-the-woodleigh-mall"
       ],
       "notes": "Rooftop playground at NEX (Level 4R). NEX says kidzPLAY @ SkyGarden is open 11am to 7pm daily; the play area is titled 'Pirates Sea Adventure'. NEX mall is open 10.30am to 10.30pm daily, next to Serangoon MRT (NE12/CC13). Nursing & baby room at SkyGarden (L4R) near the library, plus 11 more in the mall. Car park from S$1.50 first hour (weekdays). Not yet confirmed: water-play hours, age limits, wet-weather closure, maintenance day, entry fee, diaper changing.",
       "source": [
@@ -2520,7 +2517,7 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-tampines-library"
+        "sg-our-tampines-hub"
       ],
       "notes": "NParks: 70 ha over 3.2 km, includes 'Singapore's largest playground', a mangrove boardwalk and Maze, Kitchen and Butterfly Gardens. Carparks: C (Area 2, 2,542 lots, paid); D (Area 3) and F (Area 4) are free; A and E are paid. Wheelchair accessible. Entry fee not stated on the page. Not yet confirmed: nursing room, diaper changing.",
       "source": [
@@ -2598,7 +2595,6 @@
       "walk_min_from_mrt": null,
       "parking": null,
       "rainy_day_backup_ids": [
-        "sg-bishan-library",
         "sg-the-woodleigh-mall"
       ],
       "notes": "UNOFFICIAL HOURS: 8am-9pm daily, from Sassy Mama SG (posted 16 Jun 2026); the town council gives no hours (owner accepted, 27 Nov 2026). Water sprays reported to start about 9.30am. Town council playpark at Blk 144 Lorong 2 Toa Payoh, opened 28 May 2022, with water features: Maritime Magic, Beach Bonanza, Kids Kampong, Trampoline Tempo, Skates & Scooters. Free entry per blogs. Not yet confirmed: age limits, maintenance day, toilets, nursing room, diaper changing, parking.",
@@ -2750,8 +2746,7 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-waterway-point",
-        "sg-punggol-library"
+        "sg-waterway-point"
       ],
       "notes": "The park has 4 themed areas: Nature Cove, Recreation Zone, Heritage Zone and Green Gallery. It is 25.79 ha along Sentul Crescent. NParks lists Damai LRT and Punggol MRT as nearby stations. Two small paid car parks on Sentul Crescent (18 and 15 car lots). The NParks page does not mention a playground. Waterway Point is about 0.6 km and Punggol Library about 0.2 km from the OneMap point (straight line). Not yet confirmed: nursing room, diaper changing.",
       "source": [
@@ -3219,7 +3214,7 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-woodlands-library"
+        "sg-northpoint-city"
       ],
       "notes": "Daily 8.30am-6pm, last entry 5pm. Child (3-12) S$27 weekday/S$30 weekend for residents with free WildPass, S$34 non-residents; under 3 free with a ticketed adult over 21. Mandai recommends buying online. KidzWorld has Splish Splash wet play, animal contact area and a S$4 carousel. Nursing rooms at KidzWorld, Reptile Kingdom, entrance. Wagon rental S$18; free tram. Wild macaques target prams. M2 bus from Khatib MRT. Penguin exhibit closed to 30 Nov 2026. Not yet confirmed: high chairs.",
       "source": [
@@ -3307,7 +3302,7 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-tampines-library"
+        "sg-our-tampines-hub"
       ],
       "notes": "Open 24 hours. 10.06 ha park in two sections split by Tampines Ave 12, officially opened 22 Feb 2025. West: sand play with swings and rock wall, nature playgarden with dragon head slide, 60 m kids' cycling track. East: nature playgarden with swings and log beams, dog run. Nearest parking: Blk 623C Tampines Ave 12 (west), Blk 413 Tampines St 41 (east). Stepping stone path to the elevated garden is not wheelchair friendly. Not yet confirmed: nursing room, diaper changing, toilets, high chairs.",
       "source": [
@@ -3847,7 +3842,7 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-clementi-library"
+        "sg-westgate"
       ],
       "notes": "'Play Centre of the West'. Playground has 8 playsets incl. flying fox, viking ship, toddler area and a wheelchair-accessible inclusive area; also a nature playgarden. 50 ha, 3 car parks (fees apply). NParks lists Clementi and Haw Par Villa as nearby MRT stations, without walk times. McDonald's in the park. Footpath section in Area 1 closed for repairs until 31 Dec 2026. Backup: Clementi Library, about 2 km straight-line. Not yet confirmed: nursing room, diaper changing.",
       "source": [
@@ -4070,7 +4065,7 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [
-        "sg-woodlands-library"
+        "sg-northpoint-city"
       ],
       "notes": "Has a large playground, a waterfront promenade and a 400 m jetty. The car park on Admiralty Road West has 112 car lots. NParks says it is free from 6.30am to 8.30am and charged at other times. Do not feed the monkeys: long-tailed macaques are common here. Backup Woodlands Library is about 2.2 km away in a straight line. Not yet confirmed: nursing room, diaper changing.",
       "source": [
