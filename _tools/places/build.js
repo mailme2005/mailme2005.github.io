@@ -22,7 +22,7 @@ const REQUIRED = [
 ];
 const OPTIONAL = [
     "country", "high_chairs", "shade", "cost_level", "booking_required", "nearest_mrt",
-    "walk_min_from_mrt", "parking", "notes",
+    "walk_min_from_mrt", "parking", "notes", "special_hours",
 ];
 const COLUMNS = [...REQUIRED, ...OPTIONAL];
 
@@ -33,6 +33,8 @@ const CATEGORIES = [
 const STROLLER = ["yes", "partial", "no"];
 const COST_LEVELS = ["free", "low", "medium", "high"];
 const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
+/** Issue 410 (D188): the most dates one place may have special hours for. */
+const MAX_SPECIAL_DATES = 100;
 const BOUNDS = { latMin: 1.15, latMax: 1.48, lngMin: 103.6, lngMax: 104.1 };
 const ID = /^sg-[a-z0-9]+(-[a-z0-9]+)*$/;
 // Issue 382 (D145): a web address in a text field (names, area, station, notes).
@@ -98,6 +100,47 @@ function minutes(hhmm) {
     return total > 24 * 60 ? null : total;
 }
 
+/** One day's hours, "09:00-12:00,14:00-21:00" or "closed" → [["09:00","12:00"], ...] or an error. */
+function parseRanges(label, spec) {
+    if (spec === "closed") return { value: [] };
+    const ranges = [];
+    for (const range of spec.split(",").map((r) => r.trim())) {
+        const m = /^(\d{2}:\d{2})-(\d{2}:\d{2})$/.exec(range);
+        const start = m && minutes(m[1]);
+        const end = m && minutes(m[2]);
+        if (!m || start === null || end === null || start === 24 * 60) {
+            return { error: `${label}: "${range}" is not HH:MM-HH:MM or closed` };
+        }
+        if (start >= end) return { error: `${label}: ${range} ends before it starts` };
+        if (ranges.length && start < minutes(ranges[ranges.length - 1][1])) {
+            return { error: `${label}: ranges overlap or are out of order` };
+        }
+        ranges.push([m[1], m[2]]);
+    }
+    return { value: ranges };
+}
+
+/**
+ * Issue 410 (D188): "2027-02-05=10:00-17:00;2027-02-06=closed" → hours for those dates, in date
+ * order, which replace the weekday's. An empty cell is null.
+ */
+function parseSpecialHours(value) {
+    const result = {};
+    const parts = value.split(";").map((p) => p.trim()).filter(Boolean);
+    if (!parts.length) return { value: null };
+    if (parts.length > MAX_SPECIAL_DATES) return { error: `has more than ${MAX_SPECIAL_DATES} dates` };
+    for (const part of parts) {
+        const eq = part.indexOf("=");
+        const date = (eq < 0 ? part : part.slice(0, eq)).trim();
+        if (!isRealDate(date)) return { error: `"${date}" is not a real date YYYY-MM-DD` };
+        if (result[date]) return { error: `${date} appears twice` };
+        const ranges = parseRanges(date, eq < 0 ? "" : part.slice(eq + 1).trim().toLowerCase());
+        if (ranges.error) return ranges;
+        result[date] = ranges.value;
+    }
+    return { value: Object.fromEntries(Object.keys(result).sort().map((d) => [d, result[d]])) };
+}
+
 /** "mon=09:00-18:00;tue=closed;..." → { mon: [["09:00","18:00"]], tue: [], ... } or an error. */
 function parseOpeningHours(value) {
     const result = {};
@@ -108,25 +151,9 @@ function parseOpeningHours(value) {
         const spec = eq < 0 ? "" : part.slice(eq + 1).trim().toLowerCase();
         if (!DAYS.includes(day)) return { error: `"${day}" is not a day (use ${DAYS.join(", ")})` };
         if (result[day]) return { error: `${day} appears twice` };
-        if (spec === "closed") {
-            result[day] = [];
-            continue;
-        }
-        const ranges = [];
-        for (const range of spec.split(",").map((r) => r.trim())) {
-            const m = /^(\d{2}:\d{2})-(\d{2}:\d{2})$/.exec(range);
-            const start = m && minutes(m[1]);
-            const end = m && minutes(m[2]);
-            if (!m || start === null || end === null || start === 24 * 60) {
-                return { error: `${day}: "${range}" is not HH:MM-HH:MM or closed` };
-            }
-            if (start >= end) return { error: `${day}: ${range} ends before it starts` };
-            if (ranges.length && start < minutes(ranges[ranges.length - 1][1])) {
-                return { error: `${day}: ranges overlap or are out of order` };
-            }
-            ranges.push([m[1], m[2]]);
-        }
-        result[day] = ranges;
+        const ranges = parseRanges(day, spec);
+        if (ranges.error) return ranges;
+        result[day] = ranges.value;
     }
     const missing = DAYS.filter((d) => !result[d]);
     if (missing.length) return { error: `missing ${missing.join(", ")}` };
@@ -228,6 +255,8 @@ function buildPlaces(text, { today = todayInSingapore() } = {}) {
 
         const hours = parseOpeningHours(raw.opening_hours);
         if (hours.error) fail("opening_hours", hours.error);
+        const special = parseSpecialHours(raw.special_hours ?? "");
+        if (special.error) fail("special_hours", special.error);
 
         const sources = raw.source.split("|").map((s) => s.trim()).filter(Boolean);
         if (!sources.length) fail("source", "is empty");
@@ -262,6 +291,8 @@ function buildPlaces(text, { today = todayInSingapore() } = {}) {
             shade: bool("shade", false),
             cost_level: oneOf("cost_level", COST_LEVELS, false),
             opening_hours: hours.value ?? null,
+            // Only where there are any, so every other place is written as before.
+            ...(special.value ? { special_hours: special.value } : {}),
             booking_required: bool("booking_required", false),
             nearest_mrt: textField("nearest_mrt", 120, false),
             walk_min_from_mrt: int("walk_min_from_mrt", 0, 60, false),
@@ -416,4 +447,4 @@ function main(argv) {
 
 if (require.main === module) process.exitCode = main(process.argv.slice(2));
 
-module.exports = { APP_COPY, COPIES, SERVER_COPY, targets, libraryJson, publishedFields, COLUMNS, REQUIRED, OPTIONAL, parseCsv, parseOpeningHours, buildPlaces, toJson, todayInSingapore };
+module.exports = { APP_COPY, COPIES, SERVER_COPY, targets, libraryJson, publishedFields, COLUMNS, REQUIRED, OPTIONAL, parseCsv, parseOpeningHours, parseSpecialHours, buildPlaces, toJson, todayInSingapore };

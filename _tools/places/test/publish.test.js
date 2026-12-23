@@ -78,6 +78,23 @@ test("a changed fact raises the version and lists the field with before and afte
         "only the changed day, in plain form");
 });
 
+test("Issue 410: hours for single dates are published; an empty column is no change, a bad date is refused", () => {
+    const w = workspace();
+    w.run(five);
+    assert.ok(COLUMNS.includes("special_hours"));
+    assert.equal(w.run(five), 3, "the column is there but empty");
+    const rows = five.map((r) => (r.id === "sg-test-place-2" ? { ...r, special_hours: "2027-02-06=closed;2027-02-05=10:00-17:00" } : r));
+    assert.equal(w.run(rows), 0);
+    assert.equal(w.published().library_version, 2);
+    assert.deepEqual(w.published().places.map((p) => p.special_hours),
+        [undefined, { "2027-02-05": [["10:00", "17:00"]], "2027-02-06": [] }, undefined, undefined, undefined]);
+    assert.match(fs.readFileSync(w.files.summary, "utf8"), /`sg-test-place-2` \| special_hours \| \(empty\) \|/);
+    assert.equal(w.run(rows), 3, "the same dates again are no change");
+    const before = fs.readFileSync(w.files.published, "utf8");
+    assert.equal(w.run(five.map((r) => ({ ...r, special_hours: "sat=closed" }))), 1);
+    assert.equal(fs.readFileSync(w.files.published, "utf8"), before);
+});
+
 test(`up to ${MAX_REMOVALS} removals are allowed and their ids are retired`, () => {
     const w = workspace();
     w.run(five);
