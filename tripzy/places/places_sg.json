@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "library_version": 3,
+  "library_version": 4,
   "country": "SG",
   "count": 53,
   "places": [
@@ -573,7 +573,7 @@
       "max_age_months": 144,
       "typical_duration_min": 90,
       "stroller_friendly": "yes",
-      "nursing_room": false,
+      "nursing_room": true,
       "diaper_changing": false,
       "high_chairs": null,
       "shade": true,
@@ -627,7 +627,7 @@
       "walk_min_from_mrt": null,
       "parking": null,
       "rainy_day_backup_ids": [],
-      "notes": "Basement 1 of the National Library Building. Children's section: Children's Biodiversity Library by Singapore Oceanarium, a marine-themed space with about 90,600 children's titles, The Submarine programme room, gamification kiosks and an Immersive Room with an interactive projection wall. Closed on public holidays; closes 17:00 on the eves of Christmas, New Year and Chinese New Year. Reopened 12 Jan 2024 after a revamp. Not yet confirmed: nursing room, diaper changing.",
+      "notes": "Basement 1 of the National Library Building. Children's section: Children's Biodiversity Library by Singapore Oceanarium, a marine-themed space with about 90,600 children's titles, The Submarine programme room, gamification kiosks and an Immersive Room with an interactive projection wall. Closed on public holidays; closes 17:00 on the eves of Christmas, New Year and Chinese New Year. Reopened 12 Jan 2024 after a revamp. Not yet confirmed: diaper changing.",
       "source": [
         "https://www.nlb.gov.sg/main/visit-us/our-libraries-and-locations/libraries/central-library",
         "https://eservice.nlb.gov.sg/assets/branches/pdfs/Library_Details_Central_Library.pdf",
@@ -2809,7 +2809,7 @@
       "max_age_months": 216,
       "typical_duration_min": 240,
       "stroller_friendly": "partial",
-      "nursing_room": false,
+      "nursing_room": true,
       "diaper_changing": false,
       "high_chairs": null,
       "shade": null,
@@ -2858,7 +2858,7 @@
       "walk_min_from_mrt": 8,
       "parking": true,
       "rainy_day_backup_ids": [],
-      "notes": "Open on Mondays that are public or gazetted school holidays; last admission 4.15pm. KidsSTOP (age 8 and below) must be pre-booked: 10am-1pm and 2pm-5pm; no strollers inside; under 18 months free. General admission SC/PR peak $6 adult / $4 child (3-12), off-peak free; standard $12/$8. Separate tickets for Omni-Theatre and KidsSTOP. No food in galleries. Still open at the current site. Not yet confirmed: nursing room, diaper changing.",
+      "notes": "Open on Mondays that are public or gazetted school holidays; last admission 4.15pm. KidsSTOP (age 8 and below) must be pre-booked: 10am-1pm and 2pm-5pm; no strollers inside; under 18 months free. General admission SC/PR peak $6 adult / $4 child (3-12), off-peak free; standard $12/$8. Separate tickets for Omni-Theatre and KidsSTOP. No food in galleries. Still open at the current site. Nursing rooms: Level 1 (Hall B) and KidsSTOP. Not yet confirmed: diaper changing.",
       "source": [
         "https://www.science.edu.sg/",
         "https://www.science.edu.sg/visit-us/opening-hours",
@@ -2866,7 +2866,8 @@
         "https://www.science.edu.sg/visit-us/ticket-prices",
         "https://www.science.edu.sg/visit-us/getting-here",
         "https://www.science.edu.sg/visit-us/visitor-guidelines",
-        "https://www.science.edu.sg/visit-us/kidsstop/for-families"
+        "https://www.science.edu.sg/visit-us/kidsstop/for-families",
+        "https://www.science.edu.sg/visit-us/eat-shop-walk"
       ],
       "last_verified_at": "2026-11-21"
     },
@@ -3122,7 +3123,7 @@
       "max_age_months": 216,
       "typical_duration_min": 120,
       "stroller_friendly": "yes",
-      "nursing_room": false,
+      "nursing_room": true,
       "diaper_changing": false,
       "high_chairs": null,
       "shade": null,
@@ -3176,10 +3177,11 @@
       "walk_min_from_mrt": null,
       "parking": true,
       "rainy_day_backup_ids": [],
-      "notes": "S.E.A. Aquarium is now Singapore Oceanarium (RWS page published 23 Jul 2025). Full-day closures on 5, 15 and 16 December (year not shown; likely 2026). Weekend hours also apply on public holidays. Hours vary; check the calendar. 'Life in the Deep' closed for maintenance. Adult (13-59) from SGD55, child (4-12) from SGD43, senior from SGD43. Parking: B1 East Car Park; drop-off: B1 Casino Entrance. Not yet confirmed: nursing room, diaper changing.",
+      "notes": "S.E.A. Aquarium is now Singapore Oceanarium (RWS page published 23 Jul 2025). Full-day closures on 5, 15 and 16 December (year not shown; likely 2026). Weekend hours also apply on public holidays. Hours vary; check the calendar. 'Life in the Deep' closed for maintenance. Adult (13-59) from SGD55, child (4-12) from SGD43, senior from SGD43. Parking: B1 East Car Park; drop-off: B1 Casino Entrance. Not yet confirmed: diaper changing.",
       "source": [
         "https://www.rwsentosa.com/en/play/singapore-oceanarium",
-        "https://www.rwsentosa.com/zh-cn/play/singapore-oceanarium"
+        "https://www.rwsentosa.com/zh-cn/play/singapore-oceanarium",
+        "https://www.singaporeoceanarium.com/en/faq.html"
       ],
       "last_verified_at": "2026-11-21"
     },
