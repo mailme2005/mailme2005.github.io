@@ -6,7 +6,7 @@ not published.
 
 | File | What it is |
 | --- | --- |
-| `build.js` | The library checker, an exact copy of Tripzy's `places/build.js` (copied at Tripzy commit `bee219b8`, Issue 400). Change it there first, then copy it here. |
+| `build.js` | The library checker, an exact copy of Tripzy's `places/build.js` (copied at Tripzy commit `97f21054`, Issue 410). Change it there first, then copy it here. |
 | `publish.js` | CSV → checks → compares with the published file → writes the next version and a summary, within the limits below. |
 | `test/` | Offline tests: `node --test _tools/places/test/*.test.js` |
 | `../../.github/workflows/tripzy-places.yml` | Runs daily (06:00 Singapore) and on demand; opens or updates one pull request. |
