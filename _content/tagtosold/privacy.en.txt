@@ -1,0 +1,44 @@
+@updated 2026-12-24
+@summary TagToSold keeps your ledger, prices and photos on your device, and we never receive them. There is no account to create, no ads and no tracking.
+
+## What we receive
+We receive nothing you enter in the app. We only receive your email address and your message if you choose to write to us.
+### What the app keeps on your device
+- **Your items**: names, categories, condition, prices, fees, shipping, dates, listing drafts and any notes, such as where you bought it.
+- **Photos** you take or choose for an item. They are never uploaded. A photo from your library may include hidden details, such as where it was taken; those stay on your device with the photo.
+- **Your cart and recent checks**: the app keeps up to 20 recent checks.
+- **Your settings**, such as your profit goal, usual marketplace and shipping cost.
+### Camera and photos
+The camera is used only when you choose to take a photo of an item. When you add a photo from your library, the app gets only the picture you pick. The app never asks for your contacts, location or microphone.
+### When you look up sold prices
+Tapping eBay, Poshmark, Mercari or Depop opens that website, or its app if you have it, and searches for the item name you entered. That site receives the search and handles it, along with anything else you do there, under its own privacy policy. We don’t see your searches, and we never see your sign-in for those sites.
+### When you export or copy
+You can export your ledger as a file or copy a listing draft. The app does this only when you ask. An exported file contains your item names, prices and profit, but no photos. After that, the copy is handled by the app or person you send it to.
+### When you subscribe to TagToSold Pro
+Apple handles the payment, and we never receive your name, Apple Account or card details from it. The app checks with Apple on your device whether your subscription is active. Apple also gives us sales and subscription reports, which don’t identify you.
+@include email
+
+## Who helps handle it
+- **Apple** delivers the app and handles subscriptions. If iCloud Backup is on, Apple keeps the backup under your settings. If you have chosen in your device settings to share analytics with app developers, Apple may pass us crash and usage reports that don’t identify you; we use them only to fix problems and improve the app.
+- **Email (Gmail)** is used only when you write to us.
+- **This website** has no ads and no analytics scripts. Its host, GitHub, may keep basic visit records such as IP addresses.
+We don’t sell your information or use it for advertising.
+> Their own policies: [Apple privacy policy](https://www.apple.com/legal/privacy/) · [Google privacy policy](https://policies.google.com/privacy) · [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
+## Where it is kept and how to delete it
+Everything you enter stays on your device until you delete it. Your ledger is not synced to us, so we cannot see it or restore it for you.
+- **One item**: swipe left on it in your ledger and delete it. Its photo in the ledger goes with it.
+- **The whole ledger**: Settings > Clear All Ledger Items.
+- **Recent checks**: Settings > Clear Recent Scan History. An item you saved to your ledger stays there.
+- **Your cart**: open the cart and tap Clear.
+- **Everything**: delete the app. Offload App keeps the data. Deleting the app does not cancel a subscription; you can cancel it in your Apple account settings.
+- Photos in your photo library, files you exported and device backups are managed where they are kept.
+- **Your emails with us**: write to us from the address you used to see, correct or delete them.
+Depending on where you live, you may also have the right to object to how your information is used and to complain to your local data protection authority.
+
+## Children
+TagToSold is made for people who resell secondhand goods and is not aimed at children. We do not knowingly collect personal information from children. If a child has sent us personal information by email, a parent or guardian can write to us to have it deleted.
+
+## Contact us
+For any privacy question, email {email}.
+{app} is published by Little Everyday Apps (Guan Jie Tan). If this policy or the way the app handles information changes, we will update this page and the date above.

@@ -1,0 +1,88 @@
+@updated 2026-12-24
+@lede Look up what a thrift find sold for, see your profit after fees, and keep every flip in one ledger.
+@contact Please tell us your device model, iOS version and what went wrong. A screenshot helps if you have one. Don’t send passwords or personal details we don’t need.
+
+## Checking a price
+### How do I check a thrift find?
+- On the Scan tab, take a photo, upload one, or type the brand and model.
+- Under See What It Sold For, open eBay Sold, Poshmark or Mercari to see sold listings, or Depop to see items for sale.
+- Come back and enter a typical sale price and what the item costs you. If it was free, enter 0.
+You’ll see your profit after fees and shipping, and a BUY, MAYBE or SKIP rating.
+
+### Does TagToSold find the price for me?
+No. You look at real listings and enter the price yourself. The photo is there to help you recognize the item later; the app doesn’t identify items from photos.
+
+### Why does eBay ask me to sign in?
+eBay may show sold prices only to people who are signed in. An eBay account is free. You sign in on eBay’s own site, and TagToSold never sees your sign-in.
+
+### What do BUY, MAYBE and SKIP mean?
+- **BUY**: at least $20 profit and at least 80% return on what you paid.
+- **MAYBE**: at least $10 profit and at least 35% return.
+- **SKIP**: anything less.
+If the item was free, only the profit counts. Max Buy is the most you could pay and still make at least $20 and a little more than double your money. These are rules of thumb, not a promise that an item will sell.
+
+### How are fees worked out?
+The app uses each marketplace’s standard US rate as of December 2026:
+- **eBay**: 13.6% plus $0.40, or plus $0.30 for sales of $10 or less. The part of a price above $7,500 is charged 2.35%.
+- **Poshmark**: $2.95 for sales under $15, otherwise 20%.
+- **Mercari**: 10%.
+- **Facebook**: 10% on shipped orders, at least $0.80. Local pickup has no fee.
+- **Depop**: 3.3% plus $0.45.
+Your real fee can be higher, because the estimate leaves out sales tax, shipping paid by the buyer, special category rates, store plans and ads. For any other site, set your own rate in Settings > Fee on Other Sites.
+
+### Can I use other currencies?
+Not yet. Prices are in US dollars, and the built-in fees are US rates.
+
+## The cart
+### How do I add up a whole haul before I pay?
+Tap Add to Cart on a price check or in the calculator, then open the cart at the top right of the Scan tab. It shows your total cost and expected profit. When you’ve paid, tap Checkout to move everything to your ledger.
+
+### How do I use a store discount?
+In the cart, choose 10%, 25% or 50% off. The discount comes off the tag price of everything in the cart. If you add an item later, tap the discount again. To enter an exact price, tap the item and type what you paid.
+
+## Your ledger
+### How do I record a sale?
+Swipe right on the item and tap Mark Sold, or open it and tap Mark as Sold & Record Actuals. Enter the sold price, and correct the fee and shipping to match what you were really charged. For a Facebook local pickup, set the fee to 0.
+
+### I marked something as sold by mistake
+Open the item and change it back to Listed or Bought. The sold price, fees and date are removed, and the app asks you first.
+
+### How do I export my ledger?
+Tap the share button at the top of the Ledger tab. You get a CSV file that opens in Numbers, Excel or Google Sheets. It’s free on every plan. Photos aren’t included, and the file can’t be imported back into the app.
+
+### How do I remove the sample flips?
+Tap Remove Samples in your ledger. Your own items stay.
+
+### Is the tax amount exact?
+No. It simply sets aside the percentage you choose in Settings from this month’s profit. It isn’t tax advice.
+
+## TagToSold Pro
+### What is free, and what does Pro add?
+Price checks, the calculator, the cart, listing drafts and CSV export are free without limits. The free ledger holds 30 items, including sold ones. Sample flips don’t count.
+Pro adds:
+- An unlimited ledger.
+- A yearly summary of sales, fees, shipping, costs and profit.
+- A ranking of your most profitable categories.
+- Inventory reminders in your ledger for items still unlisted 7 days after you added them, or listed but unsold after 30. The app doesn’t send notifications.
+
+### How much is Pro?
+In the US, $4.99 a month or $29.99 a year. The yearly plan starts with 7 days free if you haven’t used the trial before. The app shows the price in your App Store currency before you subscribe. Subscriptions renew automatically until you cancel.
+
+### How do I cancel?
+In the app, go to Settings > Manage Subscription. You can also open your device’s Settings, tap your name, then Subscriptions. Cancel at least 24 hours before the trial or current period ends to avoid the next charge. Deleting the app doesn’t cancel a subscription.
+
+### What happens to my items if Pro ends?
+Nothing is deleted. You can still view, edit, sell, export and delete everything. If you have 30 items or more, you can’t add new ones until you’re below 30 or subscribe again.
+
+### I subscribed, but Pro isn’t showing
+Make sure you’re signed in to the App Store with the Apple Account you subscribed with. Then go to Settings > Restore Purchases.
+
+### How do I get a refund?
+Purchases are made through Apple, so Apple handles refunds. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
+
+## Your data
+### Where is my ledger saved, and will it move to a new phone?
+It’s saved only on your device, with no account and no syncing between devices. If you restore your new phone from a backup of the old one, your ledger comes with it. We don’t have a copy, so we can’t recover a ledger after the app is deleted. Export a CSV now and then to keep your own record.
+
+### Want to know more about privacy or terms?
+See the [privacy policy](privacy.html). Use of the app is covered by [Apple’s standard terms of use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
