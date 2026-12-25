@@ -1,21 +1,23 @@
-@updated 2026-12-24
+@updated 2026-12-25
 @summary TagToSold keeps your ledger, prices and photos on your device, and we never receive them. There is no account to create, no ads and no tracking.
 
 ## What we receive
-We receive nothing you enter in the app. We only receive your email address and your message if you choose to write to us.
+We receive nothing you enter in the app, unless you send it to us yourself. We receive your email address and your message if you choose to write to us.
 ### What the app keeps on your device
 - **Your items**: names, categories, condition, prices, fees, shipping, dates, listing drafts and any notes, such as where you bought it.
-- **Photos** you take or choose for an item. They are never uploaded. A photo from your library may include hidden details, such as where it was taken; those stay on your device with the photo.
+- **Photos** you take or choose for an item. They are never uploaded. The app saves a smaller copy without hidden details such as where the photo was taken. Your original in the photo library isn’t changed.
 - **Your cart and recent checks**: the app keeps up to 20 recent checks.
 - **Your settings**, such as your profit goal, usual marketplace and shipping cost.
 ### Camera and photos
-The camera is used only when you choose to take a photo of an item. When you add a photo from your library, the app gets only the picture you pick. The app never asks for your contacts, location or microphone.
+The camera is used only when you choose to take a photo of an item. When you add a photo from your library, the app gets only the picture you pick. The app reads any label, price or barcode in the photo on your device; the photo isn’t sent anywhere for this. The app never asks for your contacts, location or microphone.
 ### When you look up sold prices
-Tapping eBay, Poshmark, Mercari or Depop opens that website, or its app if you have it, and searches for the item name you entered. That site receives the search and handles it, along with anything else you do there, under its own privacy policy. We don’t see your searches, and we never see your sign-in for those sites.
+Tapping eBay, Poshmark, Mercari or Depop opens that website, or its app if you have it, and searches for the item name or barcode number you entered. That site receives the search and handles it, along with anything else you do there, under its own privacy policy. We don’t see your searches, and we never see your sign-in for those sites.
 ### When you export or copy
-You can export your ledger as a file or copy a listing draft. The app does this only when you ask. An exported file contains your item names, prices and profit, but no photos. After that, the copy is handled by the app or person you send it to.
+You can export your ledger as a file or copy a listing draft. The app does this only when you ask. An exported file contains your item names, dates, prices, profit and notes, but no photos. After that, the copy is handled by the app or person you send it to.
 ### When you subscribe to TagToSold Pro
 Apple handles the payment, and we never receive your name, Apple Account or card details from it. The app checks with Apple on your device whether your subscription is active. Apple also gives us sales and subscription reports, which don’t identify you.
+### When you join a TestFlight trial
+If you accept an invitation to test the app, Apple shows us the name and email address you were invited with, your device model and iOS version, how often you open the app, crash reports and other technical details about how it runs. If you choose to send feedback, we also receive your comments and any screenshot you attach, which may show items in your ledger.
 @include email
 
 ## Who helps handle it
@@ -27,7 +29,7 @@ We don’t sell your information or use it for advertising.
 
 ## Where it is kept and how to delete it
 Everything you enter stays on your device until you delete it. Your ledger is not synced to us, so we cannot see it or restore it for you.
-- **One item**: swipe left on it in your ledger and delete it. Its photo in the ledger goes with it.
+- **One item**: swipe left on it in your ledger, or open it and tap Delete Item. Its photo in the ledger goes with it.
 - **The whole ledger**: Settings > Clear All Ledger Items.
 - **Recent checks**: Settings > Clear Recent Scan History. An item you saved to your ledger stays there.
 - **Your cart**: open the cart and tap Clear.

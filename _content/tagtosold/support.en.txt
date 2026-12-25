@@ -1,16 +1,20 @@
-@updated 2026-12-24
+@updated 2026-12-25
 @lede Look up what a thrift find sold for, see your profit after fees, and keep every flip in one ledger.
 @contact Please tell us your device model, iOS version and what went wrong. A screenshot helps if you have one. Don’t send passwords or personal details we don’t need.
 
 ## Checking a price
 ### How do I check a thrift find?
-- On the Scan tab, take a photo, upload one, or type the brand and model.
+- On the Scan tab, take or choose a photo of the item’s label or barcode, or type the brand and model.
+- If the app can read the photo, it offers the words, barcode or tag price it found. Tap the ones that are right, and correct the name if needed.
 - Under See What It Sold For, open eBay Sold, Poshmark or Mercari to see sold listings, or Depop to see items for sale.
 - Come back and enter a typical sale price and what the item costs you. If it was free, enter 0.
 You’ll see your profit after fees and shipping, and a BUY, MAYBE or SKIP rating.
 
 ### Does TagToSold find the price for me?
-No. You look at real listings and enter the price yourself. The photo is there to help you recognize the item later; the app doesn’t identify items from photos.
+No. You look at real listings and enter the price yourself. The app can read printed words, a tag price and most product barcodes in your photo, but it doesn’t recognize what the item is or look up its value.
+
+### The app didn’t read my label or barcode
+Tap Read a Label or Barcode and take a closer, sharper photo in good light, with the label flat. Handwriting and small or curved barcodes may not work. You can always type the name or the barcode number.
 
 ### Why does eBay ask me to sign in?
 eBay may show sold prices only to people who are signed in. An eBay account is free. You sign in on eBay’s own site, and TagToSold never sees your sign-in.
@@ -26,8 +30,9 @@ The app uses each marketplace’s standard US rate as of December 2026:
 - **eBay**: 13.6% plus $0.40, or plus $0.30 for sales of $10 or less. The part of a price above $7,500 is charged 2.35%.
 - **Poshmark**: $2.95 for sales under $15, otherwise 20%.
 - **Mercari**: 10%.
-- **Facebook**: 10% on shipped orders, at least $0.80. Local pickup has no fee.
+- **Facebook**: 10% on shipped orders, at least $0.80.
 - **Depop**: 3.3% plus $0.45.
+- **Local Sale**: no fee and no shipping, for anything you sell in person, including Facebook local pickup.
 Your real fee can be higher, because the estimate leaves out sales tax, shipping paid by the buyer, special category rates, store plans and ads. For any other site, set your own rate in Settings > Fee on Other Sites.
 
 ### Can I use other currencies?
@@ -42,13 +47,22 @@ In the cart, choose 10%, 25% or 50% off. The discount comes off the tag price of
 
 ## Your ledger
 ### How do I record a sale?
-Swipe right on the item and tap Mark Sold, or open it and tap Mark as Sold & Record Actuals. Enter the sold price, and correct the fee and shipping to match what you were really charged. For a Facebook local pickup, set the fee to 0.
+Swipe right on the item and tap Mark Sold, or open it and tap Mark as Sold. Enter the sold price, and correct the fee and shipping to match what you were really charged. If you sold it in person, choose Local Sale.
+
+### How do I add something I bought or sold earlier?
+Tap + at the top of the Ledger tab, choose Bought, Listed or Sold, and pick the dates. Profit counts in the month of the sold date.
 
 ### I marked something as sold by mistake
 Open the item and change it back to Listed or Bought. The sold price, fees and date are removed, and the app asks you first.
 
 ### How do I export my ledger?
-Tap the share button at the top of the Ledger tab. You get a CSV file that opens in Numbers, Excel or Google Sheets. It’s free on every plan. Photos aren’t included, and the file can’t be imported back into the app.
+Tap the share button at the top of the Ledger tab. You get a CSV file that opens in Numbers, Excel or Google Sheets. It’s free on every plan. It includes dates, prices, fees, profit and your notes. Photos aren’t included, and the file can’t be imported back into the app.
+
+### How do I delete an item?
+Swipe left on it in your ledger, or open it and tap Delete Item at the bottom. This can’t be undone.
+
+### How do I see my profit on the Home Screen?
+Touch and hold an empty part of your Home Screen, add a widget and search for TagToSold. It shows this month’s profit and your progress toward your goal.
 
 ### How do I remove the sample flips?
 Tap Remove Samples in your ledger. Your own items stay.
@@ -63,7 +77,7 @@ Pro adds:
 - An unlimited ledger.
 - A yearly summary of sales, fees, shipping, costs and profit.
 - A ranking of your most profitable categories.
-- Inventory reminders in your ledger for items still unlisted 7 days after you added them, or listed but unsold after 30. The app doesn’t send notifications.
+- Inventory reminders in your ledger for items still unlisted 7 days after you bought them, or still unsold 30 days after you listed them. The app doesn’t send notifications.
 
 ### How much is Pro?
 In the US, $4.99 a month or $29.99 a year. The yearly plan starts with 7 days free if you haven’t used the trial before. The app shows the price in your App Store currency before you subscribe. Subscriptions renew automatically until you cancel.
