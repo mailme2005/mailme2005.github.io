@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "weekend": "2026-12-26",
+  "weekend": "2027-01-02",
   "picks": [
     {
-      "id": "2026-12-26-a",
-      "title": { "en": "Playgarden morning at Yishun Park", "zh": "上午去义顺公园玩自然游乐园" },
-      "note": { "en": "Shady trails, a big playground and a nature playgarden. Go early, as afternoon showers are forecast; Northpoint City is close by if it rains.", "zh": "林荫小径、大型游乐场和自然游乐园。预报下午有雷阵雨，早点去；下雨的话，附近就是北点城。" },
+      "id": "2027-01-02-a",
+      "title": { "en": "Water play at Jacob Ballas Children's Garden", "zh": "上午去雅格巴拉斯儿童花园玩水" },
+      "note": { "en": "Free garden for children, with water play for ages 2 to 12. Bring a change of clothes. The Tree House is closed, and water play stops in bad weather; Tanglin Mall is the rain backup.", "zh": "免费的儿童花园，2到12岁可以玩水，记得带替换衣服。树屋暂时关闭，天气不好时玩水区也会关闭。下雨可改去东陵购物中心。" },
       "part": "morning",
-      "area": "Yishun",
-      "stops": ["sg-yishun-park"],
-      "rainBackup": "sg-northpoint-city"
+      "area": "Tanglin",
+      "stops": ["sg-jacob-ballas-childrens-garden"],
+      "rainBackup": "sg-tanglin-mall"
     },
     {
-      "id": "2026-12-26-b",
-      "title": { "en": "West Coast Park playground morning", "zh": "上午去西海岸公园玩游乐场" },
-      "note": { "en": "Eight playsets, from a flying fox to a toddler area. A short footpath stretch in Area 1 is closed for repairs. Clementi Library is the rain backup.", "zh": "八组游乐设施，从滑索到幼儿区都有。1区有一小段步道在维修，暂时封闭。下雨可改去金文泰图书馆。" },
+      "id": "2027-01-02-b",
+      "title": { "en": "Wetland walk at Sengkang Riverside Park", "zh": "上午去盛港河畔公园逛湿地" },
+      "note": { "en": "Look for dragonflies and mangrove birds, then walk the fruit-themed boardwalk and find the fruit trees. If it rains, Compass One has a play trail for ages 2 to 12.", "zh": "找找蜻蜓和红树林鸟类，走走水果主题木栈道，再认一认果树。下雨的话，Compass One里有适合2到12岁孩子的游乐设施。" },
       "part": "morning",
-      "area": "Clementi",
-      "stops": ["sg-west-coast-park"],
-      "rainBackup": "sg-clementi-library"
+      "area": "Sengkang",
+      "stops": ["sg-sengkang-riverside-park"],
+      "rainBackup": "sg-compass-one"
     },
     {
-      "id": "2026-12-26-c",
-      "title": { "en": "Indoor afternoon at The Woodleigh Mall", "zh": "下午去兀里购物中心，下雨也不怕" },
-      "note": { "en": "Kiztopia's underwater-themed play space (paid, ages 1 to 12), then the mall. All indoors, so the showers don't matter. Expect school-holiday crowds.", "zh": "先去Kiztopia海底主题游乐场（收费，1到12岁），再逛商场。全在室内，不怕雷阵雨。学校假期，人会比较多。" },
+      "id": "2027-01-02-c",
+      "title": { "en": "Indoor waterfall afternoon at Jewel", "zh": "下午去星耀樟宜看室内瀑布" },
+      "note": { "en": "Free forest trails around the Rain Vortex, all indoors. It's the last weekend before both close for maintenance from 4 to 11 January, so expect a crowd.", "zh": "免费逛森林步道，看雨漩涡瀑布，全在室内。两处1月4日到11日关闭维修，这是关闭前最后一个周末，人可能会比较多。" },
       "part": "afternoon",
-      "area": "Toa Payoh",
-      "stops": ["sg-kiztopia-club-woodleigh", "sg-the-woodleigh-mall"]
+      "area": "Changi",
+      "stops": ["sg-jewel-changi-airport"]
     }
   ]
 }
