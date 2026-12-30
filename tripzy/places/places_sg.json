@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "library_version": 6,
+  "library_version": 7,
   "country": "SG",
   "count": 53,
   "places": [
@@ -1486,24 +1486,9 @@
       "shade": true,
       "cost_level": null,
       "opening_hours": {
-        "mon": [
-          [
-            "00:00",
-            "24:00"
-          ]
-        ],
-        "tue": [
-          [
-            "00:00",
-            "24:00"
-          ]
-        ],
-        "wed": [
-          [
-            "00:00",
-            "24:00"
-          ]
-        ],
+        "mon": [],
+        "tue": [],
+        "wed": [],
         "thu": [
           [
             "00:00",
