@@ -61,6 +61,8 @@ APPS = {
       files={('privacy','en'):'privacy.html', ('privacy','zh'):'privacy-zh.html', ('support','en'):'support.html', ('support','zh'):'support-zh.html'}),
   'tagtosold': dict(name=(None, 'TagToSold'), accent=('#0f7a3d', '#5fd693'),
       files={('privacy','en'):'privacy.html', ('support','en'):'support.html'}),
+  'offerjudge': dict(name=(None, 'OfferJudge'), accent=('#7a5b00', '#ffcc00'),
+      files={('privacy','en'):'privacy.html', ('support','en'):'support.html'}),
   'tripzy': dict(name=(None, 'JomFam: Family Trip Planner'), accent=('#2c5e51', '#8fcfba'),
       files={('privacy','en'):'privacy.html', ('support','en'):'support.html'},
       head=ICONS % ('#E3F2EC', '#22342E')),

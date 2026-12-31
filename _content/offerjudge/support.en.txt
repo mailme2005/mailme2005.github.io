@@ -1,0 +1,82 @@
+@updated 2027-01-01
+@lede See when today’s car rental and fuel are paid, and what you really make per hour after that. Shifts, offers, mileage and exports, all on one page.
+@contact Please tell us your iPhone model, iOS version, app version and what happened. Hide passenger names and addresses in screenshots, and never send passwords or card details.
+
+## Shifts
+### How do I record a shift?
+Tap Start shift when you go online and allow location access. Time and distance then record themselves. Tap Break when you stop for a rest and Back online when you continue. At the end, tap Finish shift and type in what your apps paid you, after their commission.
+
+### How is my real hourly worked out?
+Your pay, minus the car rental or loan, fuel, and any tolls and parking you were not paid back, divided by your time online. Waiting for trips counts as time online. Breaks don’t. Shifts under 15 minutes show no hourly figure.
+If you pay no rental or loan, the app takes off an amount for wear and servicing instead. You can change all of these costs in Settings.
+
+### How do I see what is left to earn today?
+Tap Update pay and enter everything this shift has paid so far, not just the latest trip. The bar fills up until the car and fuel are paid. After that, the figure is what you keep. Please update it only when you are parked.
+
+### Why is the car rental taken off on my day off?
+Because you still pay for it. In any week with a shift, the Week tab counts the rental for every day, starting from your first recorded shift. Today counts once you finish a shift, or once the day is over. Weeks start on Monday. A day with a shift but no pay is left out until you add the pay.
+
+### I drive two shifts in one day. Is the rental counted twice?
+No. It is counted once a day. For each shift, enter only what that shift paid.
+
+### I forgot to start or finish a shift
+Forgot to start: open Week, tap + and fill in the times and distance. Forgot to finish: finish it now and correct the end time in the form. If the car stopped long before that, the app offers the time it last moved.
+
+### Does it keep recording while I use Grab or another app?
+Yes, as long as you allowed location access and started the shift in OfferJudge. Don’t swipe OfferJudge closed during a shift. It uses GPS the whole time, so keep your iPhone on a charger.
+
+### The Lock Screen display disappeared
+iOS ends it after about eight hours. Open OfferJudge to bring it back. Your shift keeps recording without it. If it never appears, check that Live Activities are on in iOS Settings for OfferJudge.
+
+### It says “Your shift is still open”
+The app was closed while a shift was running. Tap Still driving to continue, Finish it to save what was recorded, or Discard. The distance driven in between is added as a straight-line estimate, so it may be too low.
+
+### Why is the distance different from my car or another app?
+GPS can drift, and in tunnels or car parks there may be no signal. The app then draws a straight line across the gap and notes how much was estimated. You can correct the distance when you finish the shift or edit it later.
+
+### Location is off
+The app then records only your time. Turn location on in iOS Settings → Privacy & Security → Location Services → OfferJudge, and choose While Using the App with Precise Location on. Or type in the distance when you finish.
+
+## Checking an offer
+### How do I check an offer?
+Open Trips → Check an offer. Type in the pay, distance and minutes, or choose a screenshot of the offer. The result is what the trip pays per hour after fuel, and after wear if you pay no rental or loan. The car rental is not taken off here, because you pay it whether you take the trip or not. If you will drive back empty, turn on Empty drive back.
+
+### What do ACCEPT, BORDERLINE and DECLINE mean?
+They compare the offer with your hourly target in Settings. In Singapore and Malaysia there is no target to begin with, so the app uses your own average after fuel from the last four weeks. That needs three finished shifts. Until then it says NO TARGET. INCOMPLETE means a number is missing.
+The result is only a guide. The app does not know about traffic, waiting time or incentives.
+
+### How do I check an offer without leaving Grab?
+Set it up once in the Shortcuts app. Settings → Check offers with Back Tap lists the steps. After that, a double or triple tap on the back of your iPhone reads the offer on screen and shows the answer. Some iPhones can’t do Back Tap. If yours has an Action Button, it can run the shortcut instead.
+
+### It read my screenshot wrong
+Correct the numbers by hand before you rely on the result. When a number can’t be read, the app leaves it empty and tells you. If it keeps happening with one app, send us the screenshot with names and addresses hidden.
+
+## Mileage, expenses and exports
+### What can I export?
+Open Trips → Mileage log and tap the share button. You can share a PDF summary or a CSV spreadsheet. Both include your mileage and any trips and expenses you logged one by one. They do not include the pay you entered for shifts, which is in the Week tab.
+The PDF covers your current region. The CSV includes every region, with a currency code on each row. Sample data is left out of both.
+
+### Does the app work out my tax?
+No. It keeps records you can use. For drivers in the United States, United Kingdom and Australia, it also shows an estimated mileage deduction if your type of vehicle has an official flat rate. That is an amount that may lower your taxable income, not the tax you save. It is an estimate, not tax advice, so check with your tax authority or a tax professional.
+
+## App and data
+### Is it free?
+Yes. There are no purchases, no ads and no account.
+
+### Is OfferJudge connected to Grab or other driver apps?
+No. It is an independent app and is not made or approved by them. It does not log in to your driver account, so you enter your pay yourself.
+
+### How do I change the language?
+OfferJudge comes in English and Malay. Open iOS Settings, find OfferJudge, then tap Language. If you don’t see Language, first add Malay under General → Language & Region.
+
+### How do I remove the sample shifts?
+Open Settings and tap Remove sample data. The Week tab stops showing sample shifts by itself once you finish a shift of your own.
+
+### Can I move my records to a new iPhone?
+Records don’t sync between devices. They move with a full iPhone backup or a direct transfer to the new iPhone. We have no copy to restore.
+
+### How do I delete my records?
+Open Settings and tap Delete all records. This cannot be undone. To delete one shift, open it in the Week tab, tap Edit, then Delete shift.
+
+### Want to know about privacy?
+See the [privacy policy](privacy.html).

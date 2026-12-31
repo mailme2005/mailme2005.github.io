@@ -1,0 +1,41 @@
+@updated 2027-01-01
+@summary OfferJudge needs no account, has no ads and does not track you. Your shifts, pay and mileage stay on your iPhone, where we cannot see them. When you record a shift, the app asks Apple for the names of the places where it started and ended.
+
+## What we receive
+The app itself sends us nothing. OfferJudge has no account and no server of its own, so we cannot see your pay, your shifts or where you drive.
+### Your records
+Your shifts, pay, trips, mileage, expenses and settings, such as your car rental and fuel price, are saved on your iPhone. While a shift is running, its figures also appear on your Lock Screen. If you add the widget, your weekly figures appear on your Home Screen. Anyone who can see your screen can read them.
+### Location
+The app uses your location only during a shift, to measure how far you drive. This continues while another app is on screen or the iPhone is locked. It stops when you take a break or finish the shift.
+The app keeps the distance, the times, and a label for where the shift started and ended. It does not keep your route. While a shift is running it also keeps your latest position on the iPhone, so the shift can be recovered if the app closes. That position is removed once the shift is saved or discarded.
+On iOS 26 or later, the app sends the start and end positions to Apple, once each, to get a place name or address for the label. It sends nothing in between. On earlier versions, or when Apple finds no name, the label is a rounded position, accurate to about 100 metres.
+You can use the app without location access. It then records only your time, and you type in the distance yourself.
+### Offer screenshots
+When you choose a screenshot, paste one or use the shortcut, its text is read on your iPhone. The app opens only the picture you pick or paste. It does not upload the picture or keep a copy.
+### If you test a beta version
+TestFlight is run by Apple. Apple shares crash reports, usage information such as the number of times you opened the app, and any feedback you send with us. If we invited you by email, we also see your name and email address. If you joined through a public link, we do not, unless you add your email to your feedback. We use this only to improve the app.
+### When you contact us
+We receive your email address, your message and any files you attach. We use them to reply and solve the problem, never for advertising. We delete emails once the matter is closed and they are no longer needed.
+
+## Who helps handle it
+- **Apple** delivers the app and looks up place names. If iCloud Backup is on, Apple keeps the backup under your settings. If you have chosen in iOS Settings to share analytics with app developers, Apple may pass us crash reports and usage figures that don’t identify you.
+- **Email (Gmail)** is used only when you write to us.
+- **This website** has no ads and no analytics scripts. Its host, GitHub, may keep basic visit records such as IP addresses.
+> Their own policies: [Apple privacy policy](https://www.apple.com/legal/privacy/) · [Google privacy policy](https://policies.google.com/privacy) · [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
+## Where it is kept and how to delete it
+Your records stay on your iPhone until you delete them. If you back up your iPhone to iCloud or a computer, the backup may include them. PDF and CSV files go only where you send them, and deleting records in the app does not change files you have already shared.
+- **Delete one shift**: open it in the Week tab, tap Edit, then Delete shift. Its mileage entry is deleted too.
+- **Delete one trip, drive or expense**: swipe left on it in its list.
+- **Delete all records**: open Settings and tap Delete all records. Your settings are kept. Finish a running shift first, because it is not included until it is saved.
+- **Delete everything**: delete the app. Offload App keeps the data, and earlier backups may still contain it.
+- **Stop location access**: open iOS Settings → Privacy & Security → Location Services → OfferJudge.
+- **Emails you sent us**: write to us and ask for them to be deleted.
+Depending on where you live, you may have the right to see, correct or delete personal information we hold, and to complain to your data protection authority. Because your records never reach us, this normally concerns only emails and beta testing information.
+
+## Children
+OfferJudge is made for working drivers and is not aimed at children. If a child has written to us, a parent or guardian can ask us to delete the message.
+
+## Contact us
+For any privacy question, email {email}.
+OfferJudge is published by Little Everyday Apps (Guan Jie Tan). We will update this page before any important change to how information is handled.
