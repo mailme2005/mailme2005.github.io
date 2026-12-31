@@ -1,14 +1,14 @@
-@updated 2026-11-19
+@updated 2026-12-31
 @lede Split the bill. Keep the evening easy. How it works, AI splits, purchases and backups, all on one page.
 @contact Please tell us your device model, iOS version, app version and what happened. Cover personal details in screenshots, and never send passwords or card details.
 
 ## How to use it
 ### How do I split a bill?
-There are three steps:
-- **Order**: note who had what, by typing or with your keyboard’s dictation, while it is still fresh.
+The quickest way: snap the receipt, tap who had what, and send it to the group.
 - **Receipt**: photograph the receipt or enter it by hand, then check the items, amounts, currency, tax, service charge, tip and any discount.
-- **Split**: review each person’s share and confirm.
-You can start with the receipt instead, and you can always tap an item to assign it by hand.
+- **Split**: under each dish, tap the people who had it. “Everyone” shares it across the table. You can add, rename or remove people at any time.
+- **Send**: share what each person owes with the group, with your payment details if you like, and mark people as paid when they pay you.
+For a big table, you can first note who ordered what, by typing or with your keyboard’s dictation, and let AI match it to the receipt when you pay. You can split a whole dinner without AI.
 Dictation listens in the language of the keyboard that is showing. To speak Chinese, switch to a Chinese keyboard first, then tap its microphone.
 
 ### What is free?
@@ -43,7 +43,7 @@ Apple handles refunds at [Report a Problem](https://reportaproblem.apple.com/). 
 ## Bills, backups and new devices
 ### What moves to a new device?
 - **AI split balance**: it is kept by our service. Use the same App Store account on the new device and refresh your balance as described above.
-- **Bills**: they stay on the device where you saved them. They do not sync and are not part of your phone’s backup, so restoring a backup on a new phone does not bring them back. Before changing phones or deleting the app, export them in Backup & restore, then import the file on the new phone.
+- **Bills**: they are saved on the device and do not sync. From version 1.1.0 they are part of your phone’s own backup (iCloud or a computer), so restoring that backup on a new phone can bring them back. Deleting and reinstalling the app does not. If you don’t back up your phone, or are still on an earlier version, export them in Backup & restore before changing phones or deleting the app, then import the file on the new phone.
 Please don’t delete the app while looking for a missing bill.
 
 ### How do I delete a bill, or my online AI records?
@@ -53,7 +53,7 @@ Bills on your device and your online AI records are separate; deleting one does 
 
 ## Language
 ### How do I change the language?
-Choose 中文 or English at the top of the home screen. Dish names and people’s names are kept exactly as you enter them.
+Tap “…” at the top right of the home screen and choose 中文 or English under “界面语言 · App language”. Dish names and people’s names are kept exactly as you enter them.
 
 ### Want to know about privacy?
 See the [privacy policy](privacy.html).
